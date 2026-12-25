@@ -1,4 +1,4 @@
-# [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?source=strivers-180-master-dsa-patterns&category=linear-scan&solution=better)
+# [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?source=strivers-180-master-dsa-patterns&category=linear-scan&solution=optimal)
 
 ![Difficulty: Core](https://img.shields.io/badge/Difficulty-Core-eab308?style=for-the-badge)
 

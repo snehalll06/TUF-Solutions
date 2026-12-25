@@ -16,7 +16,7 @@
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [Majority Element-I](./DSA/Arrays/majority-element-i) | [Solution-2](./DSA/Arrays/majority-element-i/Solution-2.java) | 🟡 Medium | `Arrays` | `2026-12-25` |
+| 0001 | [Majority Element-I](./DSA/Arrays/majority-element-i) | [Solution-2](./DSA/Arrays/majority-element-i/Solution-2.java) [Solution-3](./DSA/Arrays/majority-element-i/Solution-3.java) | 🟡 Medium | `Arrays` | `2026-12-25` |
 
 ---
 
